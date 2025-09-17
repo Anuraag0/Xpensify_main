@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\dto\\expensebatchsubmissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\dto\\expensebatchsubmissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\dto\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\dto\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\dto\\expensewithproofdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\dto\\expensewithproofdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\models\\expensesubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\models\\expensesubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\expenseeaseapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\expenseeaseapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\migrations\\20250418102955_linkusertoexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\migrations\\20250418102955_linkusertoexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\migrations\\20250418102224_adduserexpenserelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\migrations\\20250418102224_adduserexpenserelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\migrations\\20250412092551_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\migrations\\20250412092551_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|c:\\users\\yuvraj.patil_jadeglo\\source\\repos\\expenseeasesolution\\expenseeaseapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9AC60E5-3017-4600-8008-518A36A8A2D4}|ExpenseEaseAPI\\ExpenseEaseAPI.csproj|solutionrelative:expenseeaseapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForgotPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\ForgotPasswordDto.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\DTO\\ForgotPasswordDto.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\ForgotPasswordDto.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\DTO\\ForgotPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T10:18:19.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAQwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T09:34:27.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Models\\User.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T09:18:32.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Program.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T09:20:06.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExpenseBatchSubmissionDto.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\ExpenseBatchSubmissionDto.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\DTO\\ExpenseBatchSubmissionDto.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\ExpenseBatchSubmissionDto.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\DTO\\ExpenseBatchSubmissionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T12:18:57.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExpenseWithProofDto.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\ExpenseWithProofDto.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\DTO\\ExpenseWithProofDto.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\ExpenseWithProofDto.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\DTO\\ExpenseWithProofDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T06:41:44.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExpenseController.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Controllers\\ExpenseController.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Controllers\\ExpenseController.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Controllers\\ExpenseController.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Controllers\\ExpenseController.cs",
+              "ViewState": "AgIAACEBAAAAAAAAAAA+wFEBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T09:46:31.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Models\\Expense.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Models\\Expense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T09:18:49.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExpenseSubmission.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Models\\ExpenseSubmission.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Models\\ExpenseSubmission.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Models\\ExpenseSubmission.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Models\\ExpenseSubmission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T10:37:36.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExpenseEaseAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\ExpenseEaseAPI.csproj",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\ExpenseEaseAPI.csproj",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\ExpenseEaseAPI.csproj",
+              "RelativeToolTip": "ExpenseEaseAPI\\ExpenseEaseAPI.csproj",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-15T04:36:14.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250418102955_LinkUserToExpense.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Migrations\\20250418102955_LinkUserToExpense.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Migrations\\20250418102955_LinkUserToExpense.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Migrations\\20250418102955_LinkUserToExpense.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Migrations\\20250418102955_LinkUserToExpense.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T10:29:56.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T06:55:54.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250418102224_AddUserExpenseRelationship.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Migrations\\20250418102224_AddUserExpenseRelationship.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Migrations\\20250418102224_AddUserExpenseRelationship.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Migrations\\20250418102224_AddUserExpenseRelationship.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Migrations\\20250418102224_AddUserExpenseRelationship.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwCUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T10:22:25.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\appsettings.json",
+              "RelativeToolTip": "ExpenseEaseAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-12T09:23:05.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20250412092551_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Migrations\\20250412092551_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Migrations\\20250412092551_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Migrations\\20250412092551_InitialCreate.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Migrations\\20250412092551_InitialCreate.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAIwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T09:25:52.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\DTO\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\DTO\\RegisterDto.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\DTO\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T06:56:45.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ExpenseEaseAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\yuvraj.patil_jadeglo\\source\\repos\\ExpenseEaseSolution\\ExpenseEaseAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ExpenseEaseAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T07:13:12.225Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

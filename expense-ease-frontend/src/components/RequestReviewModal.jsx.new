@@ -1,0 +1,170 @@
+import React from 'react';
+import { getFullUrl } from '../config/api';
+
+const RequestReviewModal = ({ request, show, onClose, onApprove, onReject, onApproveAll }) => {
+  if (!show || !request) return null;
+
+  const handleApproveAll = () => {
+    onApproveAll();
+    onClose();
+  };
+
+  return (
+    <div className="modal show d-block" tabIndex="-1" style={{ backgroundColor: 'rgba(0,0,0,0.5)' }}>
+      <div className="modal-dialog modal-lg modal-dialog-centered">
+        <div className="modal-content">
+          <div className="modal-header">
+            <h5 className="modal-title">Detailed Review - Request {request.requestId?.substring(0, 8)}...</h5>
+            <button type="button" className="btn-close" onClick={onClose}></button>
+          </div>
+          <div className="modal-body">
+            <div className="mb-4">
+              <h6 className="text-muted mb-2">Request Details</h6>
+              <div className="row g-3">
+                <div className="col-md-4">
+                  <div className="mb-2">
+                    <small className="text-muted d-block">Employee:</small>
+                    <strong>{request.employeeName}</strong>
+                  </div>
+                </div>
+                <div className="col-md-4">
+                  <div className="mb-2">
+                    <small className="text-muted d-block">Submission Date:</small>
+                    <strong>{new Date(request.submissionDate).toLocaleDateString()}</strong>
+                  </div>
+                </div>
+                <div className="col-md-4">
+                  <div className="mb-2">
+                    <small className="text-muted d-block">Total Amount:</small>
+                    <strong>₹{request.totalAmount?.toLocaleString()}</strong>
+                  </div>
+                </div>
+                <div className="col-md-4">
+                  <div className="mb-2">
+                    <small className="text-muted d-block">Status Summary:</small>
+                    <div>
+                      {request.statusSummary?.map(status => (
+                        <span 
+                          key={status}
+                          className={`badge ${
+                            status === "Approved" ? "bg-success" : 
+                            status === "Rejected" ? "bg-danger" : 
+                            "bg-warning"
+                          } me-1`}
+                        >
+                          {status}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <h6 className="text-muted mb-3">Expense Distribution</h6>
+            <div className="d-flex justify-content-center mb-4">
+              {request.expenses && request.expenses.length > 0 && (
+                <div style={{ width: '200px', height: '200px' }}>
+                  <div className="d-flex flex-column align-items-center justify-content-center h-100">
+                    {Object.entries(request.expenses.reduce((acc, expense) => {
+                      acc[expense.category] = (acc[expense.category] || 0) + expense.amount;
+                      return acc;
+                    }, {})).map(([category, amount]) => (
+                      <div key={category} className="d-flex justify-content-between w-100 mb-2">
+                        <span className="badge bg-info">{category}:</span>
+                        <span>₹{amount.toLocaleString()}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <div className="table-responsive">
+              <table className="table table-hover align-middle mb-0">
+                <thead className="table-light">
+                  <tr>
+                    <th>Date</th>
+                    <th>Category</th>
+                    <th>Description</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Comment</th>
+                    <th>Proof</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {request.expenses?.map(expense => (
+                    <tr key={expense.id}>
+                      <td>{new Date(expense.date).toLocaleDateString()}</td>
+                      <td><span className="badge bg-info">{expense.category}</span></td>
+                      <td>{expense.description}</td>
+                      <td>₹{expense.amount.toLocaleString()}</td>
+                      <td>
+                        <span className={`badge ${
+                          expense.status === "Submitted" ? "bg-warning" : 
+                          expense.status === "Approved" ? "bg-success" : 
+                          expense.status === "Rejected" ? "bg-danger" : "bg-secondary"
+                        }`}>
+                          {expense.status}
+                        </span>
+                      </td>
+                      <td><small>{expense.managerComment || "—"}</small></td>
+                      <td>
+                        {expense.receiptUrl ? (
+                          <button 
+                            className="btn btn-sm btn-outline-primary" 
+                            onClick={() => window.open(getFullUrl(expense.receiptUrl), '_blank')}
+                          >
+                            View Receipt
+                          </button>
+                        ) : "—"}
+                      </td>
+                      <td>
+                        <div className="d-flex gap-1">
+                          <button 
+                            className="btn btn-sm btn-outline-success"
+                            disabled={expense.status !== "Submitted"}
+                            onClick={() => onApprove(expense.id)}
+                          >
+                            Approve
+                          </button>
+                          <button 
+                            className="btn btn-sm btn-outline-danger"
+                            disabled={expense.status !== "Submitted"}
+                            onClick={() => onReject(expense.id)}
+                          >
+                            Reject
+                          </button>
+                        </div>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div className="modal-footer">
+            <button 
+              type="button" 
+              className="btn btn-success"
+              onClick={handleApproveAll}
+            >
+              Approve All Pending
+            </button>
+            <button 
+              type="button" 
+              className="btn btn-secondary" 
+              onClick={onClose}
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default RequestReviewModal;
